@@ -45,9 +45,9 @@ De esas preguntas nació ADERION. Me interesa entender cómo podemos mejorar el 
 
 ### Capturas de pantalla
 
-![Vista inicial de la aplicación de escritorio instalada](./assets/aderion.jpg)
+![Vista inicial de la aplicación de escritorio instalada](./assets/aderion-sin-puntero.png)
 
-*Captura de la aplicación de escritorio en desarrollo.*
+*Captura de la aplicación de escritorio en desarrollo, editada para eliminar el cursor.*
 
 <p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
