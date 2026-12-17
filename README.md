@@ -62,7 +62,7 @@ flowchart TD
     Verify --> Receipt["Recibo de operación"]
 ```
 
-*Vista conceptual de los componentes y del flujo de responsabilidades; no representa las dependencias de compilación.*
+*Vista conceptual de los componentes y del flujo de responsabilidades*
 
 ### Componentes principales
 
