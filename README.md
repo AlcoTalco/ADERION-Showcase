@@ -51,7 +51,7 @@ flowchart TD
     UI["Interfaz de escritorio · WPF"] --> Core["Núcleo agéntico · Core .NET"]
     Core --> Interpreter["Interpretación"]
     Interpreter <-->|"Contrato del modelo"| Gateway["Model Gateway"]
-    Gateway <--> LLM["Modelo de lenguaje · OpenAI"]
+    Gateway <--> LLM["Modelo de lenguaje "]
     Core --> Policy["Motor de políticas"]
     Policy --> Registry["Registro de capacidades"]
     Registry --> Windows["Conector Windows"]
